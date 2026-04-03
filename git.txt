@@ -1,1 +1,2 @@
 Hello from git this is fist demo of the git sessions.
+Hello from git this is fist demo of the git sessions..
